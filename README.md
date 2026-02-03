@@ -11,6 +11,4 @@ Here are some ideas to get you started:
 - 🤔 I’m looking for help with all of the above
 - 💬 Ask me about winefarms in cape town
 - 📫 How to reach me: google
-- 😄 Pronouns: No
-- ⚡ Fun fact: Why
 -->
